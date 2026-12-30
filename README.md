@@ -1,6 +1,21 @@
 # OmieCID-Simulator
 
+[![PyPI version](https://img.shields.io/pypi/v/omiecid-simulator)](https://pypi.org/project/omiecid-simulator/)
+[![Python versions](https://img.shields.io/pypi/pyversions/omiecid-simulator)](https://pypi.org/project/omiecid-simulator/)
+[![Documentation](https://readthedocs.org/projects/omiecid-simulator/badge/?version=latest)](https://omiecid-simulator.readthedocs.io/)
+[![License](https://img.shields.io/pypi/l/omiecid-simulator)](LICENSE)
+
 **OmieCID-Simulator** is a JAX-based Python package that reproduces and analyzes order matching in the Iberian continuous intraday (CID) market, the MIBEL segment of the European Single Intraday Coupling operated by OMIE, with out-of-the-box compatibility with public OMIE data.
+
+![Orders for one electricity contract over the ten minutes before gate closure: buy orders in blue and sell orders in red wait as horizontal lines until a trade, marked by a black square, or until gate closure; bars on the right show the megawatts traded at each price.](https://raw.githubusercontent.com/francisco-rodriguez-cuenca/omiecid-simulator/v0.1.3/docs/_static/hero.png)
+
+*Synthetic orders for one quarter-hour contract, matched by the simulator.*
+
+```bash
+pip install omiecid-simulator
+```
+
+[Documentation](https://omiecid-simulator.readthedocs.io/) · [Tutorials](tutorials/README.md) · [Certification](docs/evidence.md) · [How to cite](docs/citing.md)
 
 It contains:
 
@@ -31,7 +46,7 @@ To install the exact versions this release was verified with (under Python
 3.10), add the constraints file at the release tag:
 
 ```bash
-pip install omiecid-simulator -c https://raw.githubusercontent.com/francisco-rodriguez-cuenca/omiecid-simulator/v0.1.2/constraints/verified.txt
+pip install omiecid-simulator -c https://raw.githubusercontent.com/francisco-rodriguez-cuenca/omiecid-simulator/v0.1.3/constraints/verified.txt
 ```
 
 To run the tutorials, the certification notebooks or the tests, clone the
@@ -259,8 +274,20 @@ tutorial [T03](tutorials/T03_real_data.ipynb).
 
 ## Citing
 
-If you use OmieCID-Simulator, please cite it as described in
-[`CITATION.cff`](CITATION.cff).
+If you use OmieCID-Simulator, please cite it:
+
+```bibtex
+@software{rodriguezcuenca2027omiecid,
+  title={OmieCID-Simulator},
+  author={Rodriguez-Cuenca, Francisco and S\'anchez \'Ubeda, Eugenio Francisco and L\'opez L\'opez, \'Alvaro Jes\'us},
+  year={2027},
+  version={0.1.3},
+  url={https://github.com/francisco-rodriguez-cuenca/omiecid-simulator}
+}
+```
+
+The same citation is in [`CITATION.cff`](CITATION.cff); on GitHub, the
+"Cite this repository" button gives it in other formats.
 
 The limit-order-book core derives from JAX-LOB, through
 [JaxMARL-HFT](https://github.com/vmohl/JaxMARL-HFT). Please also cite JAX-LOB:
@@ -275,6 +302,14 @@ The limit-order-book core derives from JAX-LOB, through
   primaryClass={q-fin.TR}
 }
 ```
+
+## Supporting the project
+
+OmieCID-Simulator is free and open source. If it supports your work, starring
+the repository is the simplest way to help other researchers and practitioners
+in power markets find it.
+
+[![Star on GitHub](https://img.shields.io/badge/Star%20on%20GitHub-%E2%98%85-181717?logo=github)](https://github.com/francisco-rodriguez-cuenca/omiecid-simulator)
 
 ## License
 

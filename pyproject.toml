@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "omiecid-simulator"
-version = "0.1.2"
+version = "0.1.3"
 description = "A JAX-based Python package that reproduces and analyzes order matching in the Iberian continuous intraday (CID) market operated by OMIE."
 dynamic = ["readme"]
 requires-python = ">=3.10,<3.13"
@@ -81,18 +81,18 @@ path = "README.md"
 
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = '\]\((?!https?://|mailto:|#)([^)\s]+)\)'
-replacement = '](https://github.com/francisco-rodriguez-cuenca/omiecid-simulator/blob/v0.1.2/\1)'
+replacement = '](https://github.com/francisco-rodriguez-cuenca/omiecid-simulator/blob/v0.1.3/\1)'
 
 # Inline link with a title: [text](relative/path "title").
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = '\]\((?!https?://|mailto:|#)([^)\s]+)(\s+"[^"]*")\)'
-replacement = '](https://github.com/francisco-rodriguez-cuenca/omiecid-simulator/blob/v0.1.2/\1\2)'
+replacement = '](https://github.com/francisco-rodriguez-cuenca/omiecid-simulator/blob/v0.1.3/\1\2)'
 
 # Reference-style link definition: [label]: relative/path (up to 3 leading
 # spaces; footnote definitions "[^n]:" are left alone).
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = '(?m)^( {0,3}\[(?!\^)[^\]]+\]:[ \t]*)(?!https?://|mailto:|#|<)(\S+)'
-replacement = '\1https://github.com/francisco-rodriguez-cuenca/omiecid-simulator/blob/v0.1.2/\2'
+replacement = '\1https://github.com/francisco-rodriguez-cuenca/omiecid-simulator/blob/v0.1.3/\2'
 
 [tool.hatch.build.targets.wheel]
 packages = ["omiecid_simulator"]

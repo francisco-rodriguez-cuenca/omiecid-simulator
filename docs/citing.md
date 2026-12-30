@@ -4,8 +4,8 @@ If you use OmieCID-Simulator, please cite it as below. The citation comes from t
 [`CITATION.cff`](../CITATION.cff); on GitHub, the repository's "Cite this repository" button gives it
 in other formats.
 
-> Francisco Rodriguez-Cuenca, Eugenio Francisco Sánchez Úbeda and Álvaro Jesús López López (2026).
-> *OmieCID-Simulator* (version 0.1.2) [Computer software].
+> Francisco Rodriguez-Cuenca, Eugenio Francisco Sánchez Úbeda and Álvaro Jesús López López (2027).
+> *OmieCID-Simulator* (version 0.1.3) [Computer software].
 > <https://github.com/francisco-rodriguez-cuenca/omiecid-simulator>
 
 ## Authors

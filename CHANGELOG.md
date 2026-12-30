@@ -2,6 +2,15 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.1.3] — 2026-12-30
+
+Documentation only; the package code is the same as in 0.1.2.
+
+### Changed
+
+- The README opens with a figure, the install command and direct links, and
+  gives the citation in BibTeX.
+
 ## [0.1.2] — 2026-11-06
 
 The first version published on PyPI. The package code is the same as in 0.1.1.
@@ -83,6 +92,7 @@ Initial release of OmieCID-Simulator.
 - Packaging (`pyproject.toml`, `constraints/verified.txt`) and legal metadata
   (`NOTICE`, `AUTHORS`, `CITATION.cff`) under the inherited Apache-2.0 licence.
 
+[0.1.3]: https://github.com/francisco-rodriguez-cuenca/omiecid-simulator/releases/tag/v0.1.3
 [0.1.2]: https://github.com/francisco-rodriguez-cuenca/omiecid-simulator/releases/tag/v0.1.2
 [0.1.1]: https://github.com/francisco-rodriguez-cuenca/omiecid-simulator/releases/tag/v0.1.1
 [0.1.0]: https://github.com/francisco-rodriguez-cuenca/omiecid-simulator/releases/tag/v0.1.0
